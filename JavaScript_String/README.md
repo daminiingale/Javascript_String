@@ -1,6 +1,4 @@
-# JavaScript String Assignments
-
-This project provides one webpage with 17 interactive string operations, based on the supplied assignment screenshots.
+# JavaScript String Assignment
 
 1. Count vowels
 2. Count consonants
