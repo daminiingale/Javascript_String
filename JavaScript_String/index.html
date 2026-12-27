@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JavaScript String Assignments</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <p>WISDOM SPROUTS · JAVASCRIPT PRACTICE</p>
+
+        <h1>String Operations in JavaScript</h1>
+
+        <div>
+            Practise string methods with 17 interactive operations.
+        </div>
+    </header>
+
+    <main>
+
+        <!-- String Playground Section -->
+        <section class="panel">
+
+            <div class="heading">
+
+                <div>
+                    <small>STRING PLAYGROUND</small>
+                    <h2>Try an operation</h2>
+                </div>
+
+                <button class="light" id="clearBtn">
+                    Clear input
+                </button>
+
+            </div>
+
+            <label for="inputpara">
+                Enter your text
+            </label>
+
+            <textarea
+                id="inputpara"
+                rows="5"
+                placeholder="Type or paste a sentence here..."
+            ></textarea>
+
+            <div class="resulthead">
+                <b>Result</b>
+                <span id="resultStatus">
+                    Waiting for input
+                </span>
+            </div>
+
+            <div
+                id="result"
+                class="result"
+                aria-live="polite"
+            >
+                Your result will appear here.
+            </div>
+
+            <p class="hint">
+                Tip: Use multiple lines to try line count.
+                Palindrome checks ignore spaces, punctuation and letter case.
+            </p>
+
+        </section>
+
+
+        <!-- Assignments Section -->
+        <section class="panel">
+
+            <div class="heading">
+
+                <div>
+                    <small>ASSIGNMENTS 01–17</small>
+                    <h2>Choose an operation</h2>
+                </div>
+
+                <span class="pill">
+                    17 operations
+                </span>
+
+            </div>
+
+
+            <!-- Assignment Buttons -->
+            <div class="grid">
+
+                <button data-op="vowels">
+                    <i>01</i> Count vowels
+                </button>
+
+                <button data-op="consonants">
+                    <i>02</i> Count consonants
+                </button>
+
+                <button data-op="firstWord">
+                    <i>03</i> Extract first word
+                </button>
+
+                <button data-op="hyphens">
+                    <i>04</i> Replace spaces with hyphens
+                </button>
+
+                <button data-op="split">
+                    <i>05</i> Split into words
+                </button>
+
+                <button data-op="lower">
+                    <i>06</i> Convert to lowercase
+                </button>
+
+                <button data-op="capitalize">
+                    <i>07</i> Capitalise first letter
+                </button>
+
+                <button data-op="title">
+                    <i>08</i> Convert to Title Case
+                </button>
+
+                <button data-op="spaces">
+                    <i>09</i> Count spaces
+                </button>
+
+                <button data-op="lines">
+                    <i>10</i> Count new lines
+                </button>
+
+                <button data-op="words">
+                    <i>11</i> Count words
+                </button>
+
+                <button data-op="consonantsAgain">
+                    <i>12</i> Count consonants
+                </button>
+
+                <button data-op="reverse">
+                    <i>13</i> Reverse the string
+                </button>
+
+                <button data-op="palindrome">
+                    <i>14</i> Check palindrome
+                </button>
+
+                <button data-op="sortChars">
+                    <i>15</i> Sort the string
+                </button>
+
+                <button data-op="reverseWords">
+                    <i>16</i> Reverse word order
+                </button>
+
+                <button data-op="sortWords">
+                    <i>17</i> Sort the words
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            Built with HTML, CSS and vanilla JavaScript
+            · No external libraries required.
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

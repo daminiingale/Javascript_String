@@ -1,0 +1,257 @@
+
+/* Apply box sizing to all elements */
+* {
+    box-sizing: border-box;
+}
+
+
+/* Body Styling */
+body {
+    margin: 0;
+    background: #f4f7fc;
+    color: #182230;
+    font: 16px/1.55 "Segoe UI", Arial, sans-serif;
+}
+
+
+/* Header Styling */
+header {
+    text-align: center;
+    color: white;
+    padding: 48px 18px 54px;
+
+    background: linear-gradient(
+        125deg,
+        #172554,
+        #1d4ed8 65%,
+        #4f46e5
+    );
+}
+
+
+/* Header Paragraph */
+header p {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    color: #bfdbfe;
+}
+
+
+/* Main Heading */
+h1 {
+    font-size: clamp(30px, 5vw, 46px);
+    margin: 8px 0;
+}
+
+
+/* Header Description */
+header div {
+    color: #dbeafe;
+}
+
+
+/* Main Container */
+main {
+    width: min(1000px, calc(100% - 30px));
+    margin: 28px auto 45px;
+}
+
+
+/* Panel Styling */
+.panel {
+    background: white;
+    border: 1px solid #e4e9f1;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 24px #1018280b;
+}
+
+
+/* Heading Section */
+.heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+
+/* Small Text */
+small {
+    color: #2563eb;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+}
+
+
+/* Secondary Heading */
+h2 {
+    font-size: 22px;
+    margin: 3px 0;
+}
+
+
+/* Clear Input Button */
+.light {
+    background: white;
+    color: #344054;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 9px 13px;
+    cursor: pointer;
+}
+
+
+/* Pill Styling */
+.pill {
+    background: #f1f5f9;
+    color: #667085;
+    border-radius: 30px;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+
+/* Label Styling */
+label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+
+/* Textarea Styling */
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font: inherit;
+    resize: vertical;
+    outline: none;
+}
+
+
+/* Textarea Focus Effect */
+textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px #dbeafe;
+}
+
+
+/* Result Heading */
+.resulthead {
+    display: flex;
+    justify-content: space-between;
+    margin: 16px 0 7px;
+}
+
+
+/* Result Status and Hint */
+.resulthead span,
+.hint {
+    font-size: 13px;
+    color: #667085;
+}
+
+
+/* Result Box */
+.result {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    min-height: 58px;
+    padding: 14px;
+    background: #f8faff;
+    border: 1px solid #dce5f2;
+    border-radius: 10px;
+}
+
+
+/* Successful Result */
+.result.success {
+    background: #f0fdf4;
+    border-color: #a7e4c1;
+}
+
+
+/* Button Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+}
+
+
+/* Assignment Buttons */
+.grid button {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    text-align: left;
+    min-height: 53px;
+    padding: 10px;
+    background: white;
+    border: 1px solid #e4e9f1;
+    border-radius: 9px;
+    color: #25324a;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+
+/* Button Hover Effect */
+.grid button:hover {
+    background: #f5f8ff;
+    border-color: #9bb8ff;
+    transform: translateY(-1px);
+}
+
+
+/* Assignment Number Styling */
+.grid i {
+    font-style: normal;
+    display: grid;
+    place-items: center;
+    flex: 0 0 27px;
+    height: 27px;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 7px;
+    font-size: 11px;
+}
+
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    color: #667085;
+    font-size: 13px;
+    padding: 12px;
+}
+
+
+/* Responsive Design for Tablets */
+@media (max-width: 800px) {
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* Responsive Design for Mobile */
+@media (max-width: 480px) {
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .panel {
+        padding: 17px;
+    }
+
+}
